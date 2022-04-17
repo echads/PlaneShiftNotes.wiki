@@ -18,6 +18,10 @@
 ![image](https://user-images.githubusercontent.com/37284476/163694875-3e009adb-16c7-4e4e-935b-002651fca08b.png)
 ![image](https://user-images.githubusercontent.com/37284476/163694948-1c85113a-eb5b-4c21-baef-5fdf801a9243.png)
 ![image](https://user-images.githubusercontent.com/37284476/163695482-56ab826c-2e5d-423e-b54b-d2e919e83258.png)
+# Orphia?
 ![image](https://user-images.githubusercontent.com/37284476/163695552-a0272767-bfc4-4662-ae6a-9a75dd222ba2.png)
 ![image](https://user-images.githubusercontent.com/37284476/163695592-7c8f2c6d-8e9c-49a4-95ac-4fc12942caf1.png)
 ![image](https://user-images.githubusercontent.com/37284476/163695743-3e9a82e7-1cdc-4014-a9b6-ad98f529f2a5.png)
+# Telzanna
+![image](https://user-images.githubusercontent.com/37284476/163695899-9a268c27-d113-4bdf-8532-02fbd99c2e48.png)
+![image](https://user-images.githubusercontent.com/37284476/163695908-cad0614c-425d-4d61-9118-acd2094e27cb.png)
